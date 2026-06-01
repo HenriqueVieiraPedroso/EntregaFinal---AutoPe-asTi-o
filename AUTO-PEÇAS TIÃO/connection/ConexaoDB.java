@@ -18,12 +18,6 @@ public class ConexaoDB {
         + "?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=America/Sao_Paulo&characterEncoding=UTF-8";
 
     private ConexaoDB() {}
-
-    /**
-     * Retorna uma conexão aberta com o banco.
-     * Exemplo de uso:
-     *   try (Connection conn = ConexaoDB.getConnection()) { ... }
-     */
     public static Connection getConnection() throws SQLException {
         return DriverManager.getConnection(URL, USUARIO, SENHA);
     }
